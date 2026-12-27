@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 	<ItemGroup>
 		<PackageReference Include="JetBrains.Annotations" Version="2026.2.0" />
-		<PackageReference Include="Krosoft.Extensions.Identity.Abstractions" Version="2026.12.17.15207" />
+		<PackageReference Include="Krosoft.Extensions.Identity.Abstractions" Version="2026.12.27.15400" />
 		<PackageReference Include="Krosoft.Extensions.Testing" Version="2026.12.19.15351" /> 
 	</ItemGroup>
 	<ItemGroup>
